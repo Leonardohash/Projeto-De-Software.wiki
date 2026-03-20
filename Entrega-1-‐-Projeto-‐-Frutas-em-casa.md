@@ -13,6 +13,5 @@ https://www.figma.com/design/mEtJpuuZledOnmzxlA5M3N/ApresenteFrutasEmCasa?node-i
 6. **Resumo e Endereço:** Resumo da Cesta e dados para entrega.
 7. **Pagamento:** Inserir os dados de cartão de credito.
 8. **Confirmação:** Exibir a mensagem de sucesso/boas vindas junto com protocolo.
-
-
-**2. Lista de Classes Candidatas identificadas.**
+**`````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````**
+**2. Lista de Classes Candidatas identificadas.**`````
