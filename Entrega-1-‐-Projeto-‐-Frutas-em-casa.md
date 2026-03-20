@@ -1,0 +1,2 @@
+1. Story Board - Protótipo (Sequencia de Telas)
+Aqui se encontra o link de acesso para visualização dentro do Figma referente ao fluxo principal ( Caminho Feliz ), detalhando o passo a passo do assinante ate a geração do protocolo de pedido.
