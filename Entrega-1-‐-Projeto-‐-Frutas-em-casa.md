@@ -4,12 +4,12 @@
 
 https://www.figma.com/design/mEtJpuuZledOnmzxlA5M3N/ApresenteFrutasEmCasa?node-id=0-1&p=f&t=3H4U8og7QHL0KQtZ-0
 
-* **Sequencia de telas Identificadas**
-* 1. **Apresentação e validação**: Informa o celular e envia o SMS
-* 2. **Planos:** O assinante terá que escolher um dos planos para assinar.
-* 3.** Montagem da Cesta de Frutas:** Escolher conforme limite do plano.
-* 4. **Montagem da cesta de Legumes:** Escolher conforme limite do plano.
-* 5. **Montagem da cesta de Verduras:** Escolher conforme limite do plano.
-* 6. **Resumo e Endereço:** Resumo da Cesta e dados para entrega.
-* 7. **Pagamento: **Inserir os dados de cartão de credito.
-* 8.** Confirmação:** Exibir a mensagem de sucesso/boas vindas junto com protocolo.
+**Sequencia de telas Identificadas**
+1.**Apresentação e validação**: Informa o celular e envia o SMS
+1.**Planos:** O assinante terá que escolher um dos planos para assinar.
+1. * 3.** Montagem da Cesta de Frutas:** Escolher conforme limite do plano.
+1. * 4. **Montagem da cesta de Legumes:** Escolher conforme limite do plano.
+1. * 5. **Montagem da cesta de Verduras:** Escolher conforme limite do plano.
+1. * 6. **Resumo e Endereço:** Resumo da Cesta e dados para entrega.
+1. * 7. **Pagamento: **Inserir os dados de cartão de credito.
+1. * 8.** Confirmação:** Exibir a mensagem de sucesso/boas vindas junto com protocolo.
