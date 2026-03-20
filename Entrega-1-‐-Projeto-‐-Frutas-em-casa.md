@@ -20,7 +20,7 @@ https://www.figma.com/design/mEtJpuuZledOnmzxlA5M3N/ApresenteFrutasEmCasa?node-i
 **2. Lista de Classes Candidatas identificadas.**
 | Classe | Atributos | Responsabilidades |
 | :--- | :--- | :--- |
-| **Assinante** | Celular e Endereço | Identificar o cliente e definir a localização da entrega. |
+| **Assinante** | Celular e Endereço | Identificar o cliente e definir a CEP/localização da entrega. |
 | **Plano** | Nome e número de itens | Define a quantidade de acessos a itens pelo usuário de acordo com o plano escolhido. |
 | **Produto** | Nome, tipo (Fruta, Legume ou verdura) e unidades. | Representação dos itens e suas unidades. |
 | **Cesta** | Lista de Produtos selecionados e status | Armazenar os produtos escolhidos e validar o processo da compra. |
