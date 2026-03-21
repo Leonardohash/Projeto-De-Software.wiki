@@ -1,8 +1,10 @@
 ## # > **1. Story Board - Protótipo (Sequencia de Telas)**
 
 -Disponibilização ao link de acesso para visualização dentro do Figma referente ao fluxo principal ( Caminho Feliz ), detalhando o passo a passo do assinante ate a geração do protocolo de pedido.
+<img width="1814" height="251" alt="image" src="https://github.com/user-attachments/assets/466109d9-ee26-4118-9ef7-3f245a387717" />
 
-https://www.figma.com/design/mEtJpuuZledOnmzxlA5M3N/ApresenteFrutasEmCasa?node-id=0-1&p=f&t=3H4U8og7QHL0KQtZ-0
+
+https://www.figma.com/slides/qtAUBwAdgLLBmog2bwdSwN/ApresenteFrutasEmCasa?node-id=1-42&t=4pnzTG5cifyrTn0l-0
 
 **Sequencia de telas Identificadas*
 1. **Apresentação e validação**: Informa o celular e envia o SMS
