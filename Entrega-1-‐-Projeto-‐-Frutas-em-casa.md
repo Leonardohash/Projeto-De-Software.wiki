@@ -3,10 +3,10 @@
 -Disponibilização ao link de acesso para visualização dentro do Figma referente ao fluxo principal ( Caminho Feliz ), detalhando o passo a passo do assinante ate a geração do protocolo de pedido.
 <img width="1814" height="251" alt="image" src="https://github.com/user-attachments/assets/466109d9-ee26-4118-9ef7-3f245a387717" />
 
-**Link Slides FIGMA**
-* https://www.figma.com/slides/qtAUBwAdgLLBmog2bwdSwN/ApresenteFrutasEmCasa?node-id=1-42&t=4pnzTG5cifyrTn0l-0
-**Link video apresentação.**
-* https://www.youtube.com/watch?v=L4XybSpkIOw
+
+* https://www.figma.com/slides/qtAUBwAdgLLBmog2bwdSwN/ApresenteFrutasEmCasa?node-id=1-42&t=4pnzTG5cifyrTn0l-0 (**Link Slides FIGMA**)
+* https://www.youtube.com/watch?v=L4XybSpkIOw (**Link video apresentação.**)
+
 **Sequencia de telas Identificadas*
 1. **Apresentação e validação**: Informa o celular e envia o SMS
 2. **Planos:** O assinante terá que escolher um dos planos para assinar.
