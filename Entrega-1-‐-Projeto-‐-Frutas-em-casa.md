@@ -30,3 +30,6 @@
 | **Pagamento** | Inserir dados do cartão e número do protocolo. | Validar a operação junto a operadora do cartão e gera protocolo para rastreio. |
 
 ***
+**3. Diagrama de classe de Domínio**
+
+<img width="636" height="789" alt="image" src="https://github.com/user-attachments/assets/9df26e44-a87f-4016-9ed8-03f9c9b52117" />
