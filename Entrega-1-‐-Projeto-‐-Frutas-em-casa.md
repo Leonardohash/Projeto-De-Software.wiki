@@ -25,9 +25,13 @@
 | :--- | :--- | :--- |
 | **Assinante** | Celular e Endereço | Identificar o cliente e definir a CEP/localização da entrega. |
 | **Plano** | Nome e número de itens | Define a quantidade de acessos a itens pelo usuário de acordo com o plano escolhido. |
-| **Produto** | Nome, tipo (Fruta, Legume ou verdura) e unidades. | Representação dos itens e suas unidades. |
+| **Produto** | Nome, tipo (Fruta, Legume ou verdura) e categoria. | Representação dos itens e suas unidades. |
 | **Cesta** | Lista de Produtos selecionados e status | Armazenar os produtos escolhidos e validar o processo da compra. |
+| **ItemCesta** | Quantidade, Subtotal | Ligar um produto especifico a uma cesta com a sua quantidade |
+| **Endereço** | Logadouro, Número, CEP, Cidade | Armazenar e validar os locais de entrega do assinante |
 | **Pagamento** | Inserir dados do cartão e número do protocolo. | Validar a operação junto a operadora do cartão e gera protocolo para rastreio. |
+| **Cartão de Credito** | Inserir dados do cartão. | Armazenar o meio de pagamento para futuras cobranças da assinatura. |
+| **Protocolo** | CodigoGerado, DataEmissão. | Após validação de pagamento gera numero de protocolo mostrando o final da operação. |
 
 ***
 **3. Diagrama de classe de Domínio (Entrega 2)**
