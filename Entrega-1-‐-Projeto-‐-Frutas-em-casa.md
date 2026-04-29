@@ -34,6 +34,13 @@
 | **Protocolo** | CodigoGerado, DataEmissão. | Após validação de pagamento gera numero de protocolo mostrando o final da operação. |
 
 ***
+
 **3. Diagrama de classe de Domínio (Entrega 2)**
 
 <img width="1184" height="691" alt="image" src="https://github.com/user-attachments/assets/c9871633-7090-4c8b-8bb6-ab63103c4724" />
+
+
+***
+
+
+**4. Projeto e Dinâmica do Sistema (Entrega 3)**
