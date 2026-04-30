@@ -37,7 +37,7 @@
 
 **3. Diagrama de classe de Domínio (Entrega 2)**
 
-<img width="1184" height="691" alt="image" src="https://github.com/user-attachments/assets/c9871633-7090-4c8b-8bb6-ab63103c4724" />
+<img width="1217" height="718" alt="image" src="https://github.com/user-attachments/assets/8f3df76f-07d5-4663-a832-98696e4d166c" />
 
 
 ***
