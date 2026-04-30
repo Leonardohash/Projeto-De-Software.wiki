@@ -43,4 +43,6 @@
 ***
 
 
-**4. Projeto e Dinâmica do Sistema (Entrega 3)**
+**4. Diagrama de Sequencia (Entrega 3)**
+
+<img width="1183" height="709" alt="image" src="https://github.com/user-attachments/assets/b654caad-ec81-4973-916f-a4352dc1e58f" />
