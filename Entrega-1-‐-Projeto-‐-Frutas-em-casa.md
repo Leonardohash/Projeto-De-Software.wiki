@@ -52,5 +52,5 @@
 
 **Diagrama de classe de Projeto**
 
-<img width="862" height="664" alt="image" src="https://github.com/user-attachments/assets/4361c465-4e7b-46a7-816f-fa4f57ef7854" />
+<img width="872" height="683" alt="image" src="https://github.com/user-attachments/assets/4a8153ce-be34-4bb0-b550-3041043a1240" />
 
