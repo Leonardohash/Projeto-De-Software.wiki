@@ -45,12 +45,12 @@
 
 **4. Diagrama de Sequencia (Entrega 3)**
 
-<img width="1093" height="649" alt="image" src="https://github.com/user-attachments/assets/2239b096-475f-4613-b9a9-efec4105f6e9" />
+<img width="1190" height="661" alt="image" src="https://github.com/user-attachments/assets/3f333e98-4a42-4797-9e26-0d76d6a4bd68" />
 
 
 ***
 
 **Diagrama de classe de Projeto**
 
-<img width="1028" height="687" alt="image" src="https://github.com/user-attachments/assets/482946e8-57fd-4d47-9571-f37c4a7153be" />
+<img width="862" height="664" alt="image" src="https://github.com/user-attachments/assets/4361c465-4e7b-46a7-816f-fa4f57ef7854" />
 
