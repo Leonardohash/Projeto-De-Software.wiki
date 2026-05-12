@@ -45,7 +45,7 @@
 
 **4. Diagrama de Sequencia (Entrega 3)**
 
-<img width="1190" height="661" alt="image" src="https://github.com/user-attachments/assets/3f333e98-4a42-4797-9e26-0d76d6a4bd68" />
+<img width="1457" height="854" alt="image" src="https://github.com/user-attachments/assets/bd937846-816a-48ce-a106-b9a6f01199e2" />
 
 
 ***
